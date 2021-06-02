@@ -1,3 +1,2 @@
-Welcome to the LearnWebhookTest wiki!
 Azure functions webhook request test
-Testing Webhook
+Testing Webhook POST to Azure
